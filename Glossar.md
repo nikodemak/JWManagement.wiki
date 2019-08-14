@@ -1,4 +1,4 @@
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/logo.png" width="128"></kbd>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/logo.png" width="128"></kbd>
 <kbd>**<a href="#A">A</a>**</kbd>
 <kbd>**<a href="#B">B</a>**</kbd>
 <kbd>**<a href="#C">C</a>**</kbd>

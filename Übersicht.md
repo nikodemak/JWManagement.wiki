@@ -26,7 +26,7 @@ Ein Teilnehmer kann Mitglied in unterschiedlichen Projekten sein. Jedes Projekt 
 Jeder Verkündiger erhält eine Übersicht seiner Termine. In einer Zeitlinie werden die nächsten Termine angezeigt.
 Der nächste Termin steht oben als erstes, die weiteren Folgen in zeitlicher Reihenfolge nach unten.<br/>
 
-<img src="/JWDeveloper/JWManagement/wiki/images/Ü-timeline.png" alt="Meine Schichten" align="Center" width="512"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Ü-timeline.png" alt="Meine Schichten" align="Center" width="512"><br/>
 
 - *Offene Bewerbung:* Es werden alle offene Bewerbungen in oranger Farbe angezeigt, tippt man in die Bewerbung hinein dann wird man direkt zur Schicht geleitet. Rechts von der Zeitlinie findet man die Angaben: in Wie Vielen Tagen dieser Termin stattfindet, sowie Datum und Uhrzeit. Auf der Zeitlinie zeigt ein Fragezeichen in orange die offene Bewerbung an. Links der Zeitlinie sind die Namen der Schichten und Teams angezeigt.
 
@@ -46,11 +46,11 @@ Hier werden ältere Schichten angezeigt.
 Jeder neue Teilnehmer bekommt ein "Welcome Guide" der die wichtigsten Bestandteile der Übersicht erklärt. 
 Mit dem x wird der Guide dauerhaft geschlossen.<br/>
 
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-1.png" alt="Guide1" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-2.png" alt="Guide2" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-3.png" alt="Guide3" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-4.png" alt="Guide4" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-5.png" alt="Guide5" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-6.png" alt="Guide6" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-7.png" alt="Guide7" align="Center" width="512"></kbd><br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Guide-8.png" alt="Guide8" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-1.png" alt="Guide1" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-2.png" alt="Guide2" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-3.png" alt="Guide3" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-4.png" alt="Guide4" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-5.png" alt="Guide5" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-6.png" alt="Guide6" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-7.png" alt="Guide7" align="Center" width="512"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Guide-8.png" alt="Guide8" align="Center" width="512"></kbd><br/>

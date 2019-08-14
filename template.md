@@ -24,7 +24,7 @@
 
 ***
 Logo
-<img src="/JWDeveloper/JWManagement/wiki/images/logo.png" alt="logo" align="Center" width="256"> <br/>
+<img src="/nikodemak/JWManagement/wiki/images/logo.png" alt="logo" align="Center" width="256"> <br/>
 ***
 <p align="center">
   <b>Some Links:</b><br>
@@ -32,13 +32,13 @@ Logo
   <a href="#">Link 2</a> |
   <a href="#">Link 3</a>
   <br><br>
-  <img src="/JWDeveloper/JWManagement/wiki/images/logo.png" alt="logo" align="Center" width="128">
+  <img src="/nikodemak/JWManagement/wiki/images/logo.png" alt="logo" align="Center" width="128">
 </p>
 ***
 
-  <img src="/JWDeveloper/JWManagement/raw/master/public/img/helmet.png" width="32">
+  <img src="/nikodemak/JWManagement/raw/master/public/img/helmet.png" width="32">
 
 <p align="center">
   <br>
-  <img src="/JWDeveloper/JWManagement/wiki/images/logo.png" alt="logo" align="Center" width="128">
+  <img src="/nikodemak/JWManagement/wiki/images/logo.png" alt="logo" align="Center" width="128">
 </p>

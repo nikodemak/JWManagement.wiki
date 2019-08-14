@@ -2,8 +2,8 @@
 
 **Meine Daten**
 - Profilbild ändern: <br/> Tippe auf den Rombus-Symbol, um ein Profilbild hochzuladen. Wähle aus einem Verzeichnis eine png oder jpeg Datei aus und lade diese hoch. <br/>
-<kbd><img src=/JWDeveloper/JWManagement/wiki/images/profil-1.png alt="Profil-1" width=64></kbd> >>>
-<kbd><img src=/JWDeveloper/JWManagement/wiki/images/profil-2.png alt="Profil-2" width=256></kbd><br/>
+<kbd><img src=/nikodemak/JWManagement/wiki/images/profil-1.png alt="Profil-1" width=64></kbd> >>>
+<kbd><img src=/nikodemak/JWManagement/wiki/images/profil-2.png alt="Profil-2" width=256></kbd><br/>
 
 - Folgende persönlichen Daten können verwaltet werden: <br/> Benutzername, Vorname, Nachname, E-Mail Adresse, Telefonnummer, Versammlungsname, Sprachen, Geschlecht, Geburtstag.
 - Dienstvorrechte:<br/> Verkündiger, Hilfspionier, Pionier, Sonderpionier, Kreisaufseher, Bethelit oder LDC Baudiener
@@ -20,4 +20,4 @@
 **Urlaub**
 - Innerhalb der genannten Zeiträume, erkennen die Schichtleiter und Schichteinteiler die Verfügbarkeit des Verkündigers. 
 <br\>
-<kbd><img src=/JWDeveloper/JWManagement/wiki/images/profil-3.png alt="Profil-3" width=512></kbd>
+<kbd><img src=/nikodemak/JWManagement/wiki/images/profil-3.png alt="Profil-3" width=512></kbd>

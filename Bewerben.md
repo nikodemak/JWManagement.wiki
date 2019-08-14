@@ -11,7 +11,7 @@ Vorbereitungen:
 - Alle Teilnehmer bekommen die Rolle "Ersatz-Teamleiter"
 - Schichten mit "Sofort Zusagen" anlegen
 - mindest Teilnehmer und maximal Teilnehmer bestimmen.<br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/bsp1-1.png">
+<img src="/nikodemak/JWManagement/wiki/images/bsp1-1.png">
 
 ***
 ### <a Name="2"/>Bewerbungen automatisch Zusagen mit Teamleiter und Schichtbericht<br/>
@@ -21,7 +21,7 @@ Vorbereitungen:
 - Schichten mit "Sofort Zusagen" anlegen
 - mindest Teilnehmer: bestimmen die automatische Zusagen wenn ein Teamleiter vorhanden ist
 - maximal Teilnehmer: schließt das Team, wenn ein Teamleiter vorhanden ist.<br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/bsp2-1.png">
+<img src="/nikodemak/JWManagement/wiki/images/bsp2-1.png">
 
 ***
 ### <a Name="3"/>Hinzufügen von Teilnehmern in Schichten<br/>
@@ -31,5 +31,5 @@ Vorbereitungen:
 - Schichten mit "Sofort Zusagen" anlegen
 - mindest Teilnehmer: haben keinen Einfluss mehr auf die Zusagen
 - maximal Teilnehmer: schließt das Team, wenn maximum erreicht wurde, auch wenn kein Teamleiter vorhanden ist.<br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/bsp3-1.png">
+<img src="/nikodemak/JWManagement/wiki/images/bsp3-1.png">
 

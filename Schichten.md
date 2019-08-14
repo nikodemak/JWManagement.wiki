@@ -1,4 +1,4 @@
-Jede [Schicht](/JWDeveloper/JWManagement/wiki/Glossar#Schicht) ist Bestandteil eines [Tags](/JWDeveloper/JWManagement/wiki/Glossar#Tag). Dem Verkündiger werden nur die Schichten angezeigt, die seinen zugewiesenen Tags entsprechen. Durch tippen auf eine Schicht, öffnen sich alle Termine der aktuellen Woche. Mit der Funktion „Alles Anzeigen“ werden alle zugewiesenen Schichten mit ihren Terminen parallel angezeigt. 
+Jede [Schicht](/nikodemak/JWManagement/wiki/Glossar#Schicht) ist Bestandteil eines [Tags](/nikodemak/JWManagement/wiki/Glossar#Tag). Dem Verkündiger werden nur die Schichten angezeigt, die seinen zugewiesenen Tags entsprechen. Durch tippen auf eine Schicht, öffnen sich alle Termine der aktuellen Woche. Mit der Funktion „Alles Anzeigen“ werden alle zugewiesenen Schichten mit ihren Terminen parallel angezeigt. 
 
 **<a href="#1">Wie kann man die Kalender-Ansicht ändern?</a>**<br/>
 **<a href="#2">Wie funktioniert die Kalender Navigation?</a>**<br/>
@@ -41,7 +41,7 @@ Im Drop-Down-Menü der Wochenanzeige kann man in der letzten Zeile eine "Neue Wo
 
 ### <a Name="7"/>Funktionen in einem Schichtfenster
 - Für einen**Teilnehmer**:<br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Teilnehmer_0.png" alt="Tln" align="Center" width="256"></kbd><kbd><img src="/JWDeveloper/JWManagement/wiki/images/Teilnehmer_1.png" alt="Tln1" align="Center" width="256"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Teilnehmer_0.png" alt="Tln" align="Center" width="256"></kbd><kbd><img src="/nikodemak/JWManagement/wiki/images/Teilnehmer_1.png" alt="Tln1" align="Center" width="256"></kbd><br/>
   - Mit dem Button *Bewerben* kann ein Teilnehmer sich für diese Schicht registrieren. 
   - Mit dem Button *Teilnahme absagen* kann ein Teilnehmer seine Bewerbung zurückziehen. 
 
@@ -50,7 +50,7 @@ Im Drop-Down-Menü der Wochenanzeige kann man in der letzten Zeile eine "Neue Wo
   - Mit dem Button *Bericht*, kann ein Schichtbericht erstellt werden. 
 
 - Für einen **Administrator, Schichtleiter und Schichteinteiler**:<br/>
-<kbd><img src="/JWDeveloper/JWManagement/wiki/images/Teilnehmer_2.png" alt="SL" align="Center" width="256"></kbd><br/>
+<kbd><img src="/nikodemak/JWManagement/wiki/images/Teilnehmer_2.png" alt="SL" align="Center" width="256"></kbd><br/>
   - *Bewerbungsfunktion wie beim Teilnehmer*
   - *Berichtsfunktion wie bei den Teamleitern*
   - Erweiterte Ansichten und Funktionen: Verkündiger Informationen, Bewerbungsverlauf etc.<br/>

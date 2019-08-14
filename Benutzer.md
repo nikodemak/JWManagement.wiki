@@ -10,28 +10,28 @@ Beschreibung der Benutzerverwaltung eines Projekts:
 ### <a Name="1"/>Teilnehmerliste<br/>
 
 In der Benutzerverwaltung sind alle Teilnehmer des Projekts aufgelistet. Ein Teilnehmer wird immer unabhängig vom Projekt angelegt, daher kann er in mehreren Projekten aktiv sein. Die Teilnehmerliste enthält die folgenden  Profildaten auf einen Blick: Vorname, Nachname, E-Mail-Adresse, Telefonnummer und Versammlungsnamen. Mit der ➕Funktion werden pro Teilnehmer mehr Profildaten angezeigt, diese sind: Benutzername, Fremdsprachenkenntnisse, Geschlecht, Dienstvorrecht und Dienstamt. In der mobilen Web-Ansicht werden die Spalten reduziert dargestellt. Über ein Suchfeld kann die Liste gefiltert werden, die Suchfunktion beachtet alle Einträge in der Liste. Durch tippen auf dem Spaltenüberschrift, werden die Einträgen entweder aufwärts oder abwärts sortiert.<br>
-  <img src="/JWDeveloper/JWManagement/wiki/images/VB-Liste_1.png" align="Center" width="768"><br/>
+  <img src="/nikodemak/JWManagement/wiki/images/VB-Liste_1.png" align="Center" width="768"><br/>
 VB-Liste_1
 
 ### <a Name="2"/>Benutzer hinzufügen<br/>
 Es können Teilnehmer manuell angelegt werden oder mit einer csv-Datei importiert werden.
 - **Benutzer manuell hinzufügen** <br/>
 Ein Benutzer wird mit der Funktion "Neue Verkündiger anlegen" angelegt. Nach Eingabe der E-Mail Adresse, wird von jwmanagement geprüft ob ein Benutzer mit dieser E-Mail Adresse bereits existiert. Wird zu der E-Mail Adresse ein Benutzer erkannt, wird der Vor und Nachname angezeigt. Stimmen die Angaben überein, wird der Benutzer ohne Einladungsmail in das Projekt eingefügt. Ansonsten müssen noch Vorname und Nachname eingesetzt werden. <br>
-  <img src="/JWDeveloper/JWManagement/wiki/images/VB-User_add.png" align="Center" width="512"><br/>
+  <img src="/nikodemak/JWManagement/wiki/images/VB-User_add.png" align="Center" width="512"><br/>
 VB-User_add
 
 - **Benutzerliste importieren**<br/>
 Mit einem Texteditor wird eine Datei im UTF-8 Format angelegt. Folgende Reihenfolge muss beachtet werden. 
 (* Felder sind erforderlich): E-Mail*, Vorname*, Nachname*, Geschlecht(m oder w)*, Telefon Nr., Geburtstag (Deutsches-, Englisches- oder ISO 8601-Format), Dienstvorrecht('publisher', 'auxiliary', 'regular', 'special', 'circuit', 'bethelite' oder 'ldc'), Versammlungsvorrecht('publisher', 'servant' oder 'elder'), Versammlung<br/>
 Nach dem Import prüft jwmanagement die Teilnehmerliste, ob eines der importierten Benutzer bereits einen Account besitzt. Neue Benutzer werden angelegt und bestehende Benutzer werden dem Projekt hinzugefügt. <br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/VB-User_import2.png" align="Center" width="512"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/VB-User_import2.png" align="Center" width="512"><br/>
 VB-User_import2<br/>
 
 
 - **Angelegte Verkündiger einladen** <br/>
 Mit der Funktion "Angelegte Verkündiger einladen" können mehrere Verkündiger des Projekts ausgewählt werden und werden per Mail benachrichtigt. > siehe Einladungsmail. Mit der Einladungsmail erhält der Verkündiger die Möglichkeit einen Benutzernamen und Passwort in JW Management einzurichten. Nach seiner Registrierung ist er Mitglied des Projekts. <br/>
 Bereits eingeladene Verkündiger werden in "orange" angezeigt.<br>
-<img src="/JWDeveloper/JWManagement/wiki/images/VB-User_send.png" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/VB-User_send.png" align="Center" width="128"><br/>
 VB-User_send
 <br/>
 
@@ -44,7 +44,7 @@ Die Benutzerberechtigungen werden in zwei Bereichen eingeteilt: Projekt-Berechti
 - Ein **Schichteinteiler** hat die Berechtigungen eines Teilnehmers und kann darüber hinaus Schichten einteilen.
 - Ein **Literaturdiener** hat die Berechtigungen eines Teilnehmers und kann darüber hinaus die Schichtberichte und das Depot einsehen und bearbeiten. Und hat Zugriff auf die internen Projektnotizen. 
 - Ein **Teilnehmer** darf die Informationsseite lesen.<br>
-  <img src="/JWDeveloper/JWManagement/wiki/images/VB-User_rolls.png" align="Center" width="128"><br/>
+  <img src="/nikodemak/JWManagement/wiki/images/VB-User_rolls.png" align="Center" width="128"><br/>
 VB-User_rolls
 <br/>
 

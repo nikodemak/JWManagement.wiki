@@ -7,7 +7,7 @@ Die hier beschriebenen Beispiele, dienen zum erlernen und verstehen des Schichts
 >>- Beschreibe einen eindeutigen Tag-Namen! Zum Beispiel "Trollydienst" <br/>
 >>- Wähle ein passendes Bild! Zum Beispiel "Trolley"<br/>
 >>
->><img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_1.png" alt="vTag" align="Top" width="512"><br/>
+>><img src="/nikodemak/JWManagement/wiki/images/VE-Tags_1.png" alt="vTag" align="Top" width="512"><br/>
 >
 > ### 2. Einen Team anlegen!
 >> `Übersicht/Verwaltung/Einstellungen/Team`<br/>
@@ -16,7 +16,7 @@ Die hier beschriebenen Beispiele, dienen zum erlernen und verstehen des Schichts
 >>- Füge ein Bild mit der Route hinzu und einen Link der Route von google Maps<br/>
 *Eine Beschreibung zur Bedienung von google maps, ist nicht Bestandteil dieses Wiki*<br/>
 >>
->><img src="/JWDeveloper/JWManagement/wiki/images/VE-Team_1.png" align="Center" width="416"><img src="/JWDeveloper/JWManagement/wiki/images/VE-Teams_pic.png" align="Center" width="160"><br/>
+>><img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" align="Center" width="416"><img src="/nikodemak/JWManagement/wiki/images/VE-Teams_pic.png" align="Center" width="160"><br/>
 >
 > ### 3. Treffpunkte anlegen
 >> `Übersicht/Verwaltung/Einstellungen/Treffpunkte` <br/> 
@@ -24,35 +24,35 @@ Die hier beschriebenen Beispiele, dienen zum erlernen und verstehen des Schichts
 >>- Lade ein Bild hoch.
 >>- Füge einen weiteren Treffpunkt "Rathaus" und "Schönhausen" hinzu.<br/>
 >>
->><img src="/JWDeveloper/JWManagement/wiki/images/VE-Treff_1.png" align="Center" width="448"><img src="/JWDeveloper/JWManagement/wiki/images/VE-Treff_pic.png" align="Center" width="160"><br/>
+>><img src="/nikodemak/JWManagement/wiki/images/VE-Treff_1.png" align="Center" width="448"><img src="/nikodemak/JWManagement/wiki/images/VE-Treff_pic.png" align="Center" width="160"><br/>
 
 ***
 ## <a Name="2"/>Vorlagewoche erstellen<br/>
 > ### 1. Eine Vorlagewoche hinzufügen 
 >> `Übersicht/Verwaltung/Einstellungen/Tag`<br/>
 Füge im Tag mit dem Plus-Symbol eine neue Vorlagewoche hinzu und definiere einen Namen! Zum Beispiel "Wöchentlich".<br/>
-><img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_Vnew.png" align="Center" width="256"><br/>
+><img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vnew.png" align="Center" width="256"><br/>
 >### 2. Vorlagewoche bearbeiten<br/>
 >>- Bearbeite die Vorlagewoche mit dem Werzeug-Symbol "🔧Schicht bearbeiten".<br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_Vedit.png" align="Center" width="256"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vedit.png" align="Center" width="256"><br/>
 >>- Um eine Schicht anzulegen tippe auf das blaue Plus-Symbol unterhalb des Montags. Es wird eine Schicht mit dem ersten Team angelegt.
->>- Wiederhole dies mit Dienstag<br/><img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_cop2.png" align="Center" width="256">
+>>- Wiederhole dies mit Dienstag<br/><img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_cop2.png" align="Center" width="256">
 >  ### 2. Einen Start-Ende Treffpunkt und Ort einfügen
 >> Tippe in die Montags-Schicht und ändere:
 >>- den Start-Treffpunkt auf "Rathaus"
 >>- den Ende-Treffpunkt auf "Marktplatz"
 >>- den Ort wähle "Schönhausen". 
 >>- Wiederhole dies beim Dienstag.<br/>
->> <img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_edit.png" align="Center" width="256"><br/>
+>> <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_edit.png" align="Center" width="256"><br/>
 >>
 ## <a Name="3"/>Schichten mit einer Vorlagewoche erstellen
 > ### Schichten anlegen
 >> `Übersicht/Schichten/Trolleydienst`<br/>
 Im Drop-Down Menü der Wochenanzeige, findet man in der letzten Zeile die Funktion "+ Neue Woche anlegen". <br/>
->> <img src="/JWDeveloper/JWManagement/wiki/images/S-Vorlage_add.png" align="Center" alt="S-Vorlage_add" width="512"><br/>
+>> <img src="/nikodemak/JWManagement/wiki/images/S-Vorlage_add.png" align="Center" alt="S-Vorlage_add" width="512"><br/>
 >>
 >>Im Kalender markiert man die gewünschte Woche und wählt die Vorlagewoche aus! Zum Beispiel **(Trolleydienst --> Wöchentlich)**. <br/>
->> <img src="/JWDeveloper/JWManagement/wiki/images/S-Kal_date.png" align="Center" alt="S-Kal_date" width="256"><br/>
+>> <img src="/nikodemak/JWManagement/wiki/images/S-Kal_date.png" align="Center" alt="S-Kal_date" width="256"><br/>
 >>
 >>Es werden alle Schichten, gemäß dieser Vorlagewoche angelegt.<br/>
->> <img src="/JWDeveloper/JWManagement/wiki/images/1.png" align="Center" width="128">
+>> <img src="/nikodemak/JWManagement/wiki/images/1.png" align="Center" width="128">

@@ -15,7 +15,7 @@ Beschreibung des Verwaltungsbereich eines Projekts:
 
 <p align="Center">
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Einst_0.png" alt="VE-Einst_0" align="Center" width="512"><br/><\p></kbd>
+<img src="/nikodemak/JWManagement/wiki/images/VE-Einst_0.png" alt="VE-Einst_0" align="Center" width="512"><br/><\p></kbd>
 
 ### <a Name="2"/> Tags <br/>
 
@@ -23,7 +23,7 @@ Jedes Projekt benötigt mindestens einen Tag, um Schichten anzulegen. Die Teilne
 <br/>
 <p align="Center">
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_0.png" alt="VE-Tags_0" align="Center" width="512">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Tags_0.png" alt="VE-Tags_0" align="Center" width="512">
 <br/><\p></kbd>
 <br/>
 <br/>
@@ -32,7 +32,7 @@ Jedes Projekt benötigt mindestens einen Tag, um Schichten anzulegen. Die Teilne
 Füge mit dem Plus-Symbol einen Tag hinzu. <br/>
 <p align="center">
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_new.png" alt="VE-Tags_new" align="Center" width="256">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Tags_new.png" alt="VE-Tags_new" align="Center" width="256">
 <br/><\p></kbd>
 <br/>
 <br/>
@@ -42,49 +42,49 @@ Füge mit dem Plus-Symbol einen Tag hinzu. <br/>
 Es sind folgende Bilder vorhanden:<br/>
 <p align="center">
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Ordner.png" alt="Ordner" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Ordner.png" alt="Ordner" width="128"><br/>
 Personen
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Trolley.png" alt="Trolley" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Trolley.png" alt="Trolley" align="Center" width="128"><br/>
 Trolley 
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Infostand.png" alt="Infostand" align="Center" width="128"><br/> Infostand
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Infostand.png" alt="Infostand" align="Center" width="128"><br/> Infostand
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Bau.png" alt="Bau" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Bau.png" alt="Bau" align="Center" width="128"><br/>
 Bauarbeiten
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Kochen.png" alt="Kochen" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Kochen.png" alt="Kochen" align="Center" width="128"><br/>
 Küche
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Reinigung.png" alt="Reinigung" align="Center" width="128"><br/>Reinigung
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Reinigung.png" alt="Reinigung" align="Center" width="128"><br/>Reinigung
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-ersteH.png" alt="1.Hilfe" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-ersteH.png" alt="1.Hilfe" align="Center" width="128"><br/>
 Erste Hilfe
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Internet.png" alt="Internet" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Internet.png" alt="Internet" align="Center" width="128"><br/>
 Internet
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Hafen.png" alt="Hafendienst" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Hafen.png" alt="Hafendienst" align="Center" width="128"><br/>
 Hafendienst
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Rast.PNG" alt="Rast" align="Center" width="128"> <br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Rast.PNG" alt="Rast" align="Center" width="128"> <br/>
 Rastplätze
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Technik.png" alt="Technik" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Technik.png" alt="Technik" align="Center" width="128"><br/>
 Technik
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/Icon-Treff.png" alt="Treff" align="Center" width="128"><br/>
+<img src="/nikodemak/JWManagement/wiki/images/Icon-Treff.png" alt="Treff" align="Center" width="128"><br/>
 Treffpunkte
 </kbd>
 <\p>
@@ -95,10 +95,10 @@ Tippe auf die Vorlagewoche um diese Schicht zu bearbeiten, den Namen der Vorlage
 
 <p align="center">
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_Vnew.png" alt="VE-Tags_Vnew" align="Center" width="300">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vnew.png" alt="VE-Tags_Vnew" align="Center" width="300">
 </kbd>
 <kbd>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_Vedit.png" alt="VE-Tags_Vedit" align="Center" width="300">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vedit.png" alt="VE-Tags_Vedit" align="Center" width="300">
 </kbd>
 <br/>
 <\p>
@@ -108,21 +108,21 @@ Mit dem Löscheimer-Symbol wird ein Tag gelöscht.
 
 <p align="center">
 <br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Tags_1.png" alt="VE-Tags_1" align="Center" width="512">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Tags_1.png" alt="VE-Tags_1" align="Center" width="512">
 <br/><\p></kbd><br/>
 
 
 ### <a Name="3"/> Teams <br/>
 Jedes Projekt benötigt mindestens ein Team, um Schichten anzulegen. Innerhalb einer Schicht kann es mehrere Teams geben. Ein Team beschreibt einen Teilbereich einer Schicht auf dem sich ein Teilnehmer bewerben kann. <br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Teams_0.png" alt="VE-Teams_0" align="Center" width="512">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Teams_0.png" alt="VE-Teams_0" align="Center" width="512">
 <br/>
 <\p>
 
 - **Team anlegen und bearbeiten:**<br/>
 Über das Plus-Symbol wird ein weiteres Team angelegt. Ein Team definiert sich durch einen eindeutigen Namen.<br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Teams_new.png" alt="VE-Teams_New" align="Center" width="512">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Teams_new.png" alt="VE-Teams_New" align="Center" width="512">
 <br/>
 <\p>
 
@@ -134,8 +134,8 @@ Das Bild läßt sich mit einem Link verknüpfen, um weiter Informationen zu Folg
 - **Aktion:** <br/>Mit dem Löscheimer-Symbol wird ein Team gelöscht. 
 <br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Team_1.png" alt="VE-Teams_1" align="Center" width="400">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Teams_pic.png" alt="VE-Teams_Pic" align="Center" width="200">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" alt="VE-Teams_1" align="Center" width="400">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Teams_pic.png" alt="VE-Teams_Pic" align="Center" width="200">
 <br/>
 <\p>
 
@@ -149,13 +149,13 @@ In jeder Schicht können die Teams Treffpunkte zugewiesen bekommen. Dadurch kön
 <kbd>💡 Ändert man die Treffpunkte/Orte in der Wochenvorlage, hat das keine Auswirkung auf bereits angelegten Schichten im Live-Modus
 </kbd>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Treff_0.png" alt="VE-Treff_0" align="Center" width="512">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Treff_0.png" alt="VE-Treff_0" align="Center" width="512">
 <br/><\p>
 
 - **Treffpunkte anlegen und bearbeiten:**<br/>
 Über das Plus-Symbol wird ein Treffpunkt angelegt.<br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Treff_new.png" alt="VE-Treff_new" align="Center" width="256">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Treff_new.png" alt="VE-Treff_new" align="Center" width="256">
 <br/><\p>
 
 - **Bild** <br/> Pro Treffpunkt kann optional ein Bild hochladen werden.<br/>
@@ -164,8 +164,8 @@ In jeder Schicht können die Teams Treffpunkte zugewiesen bekommen. Dadurch kön
 
 - **Aktion:** <br/> Mit dem Löscheimer-Symbol wird ein Treffpunkt gelöscht.<br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Treff_1.png" alt="VE-Treff_1" align="Center" width="400">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Treff_pic.png" alt="VE-Treff_pic" align="Center" width="200">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Treff_1.png" alt="VE-Treff_1" align="Center" width="400">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Treff_pic.png" alt="VE-Treff_pic" align="Center" width="200">
 <br/><\p>
 
 ***
@@ -173,7 +173,7 @@ In jeder Schicht können die Teams Treffpunkte zugewiesen bekommen. Dadurch kön
 Mit einer Vorlagewoche wird für eine ganze Woche verschiedene Schichten erstellt. Eine Vorlagewoche wird benötigt, um wiederkehrenden Schichten anzulegen. Über ein Automatismus können Vorlagenwochen automatisch angelegt werden. Pro Wochentag fügt man mit dem Plus-Symbol eine Schicht hinzu.<br/>
 
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_week.png" alt="VE-Vorlage_week" align="Center" width="512">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_week.png" alt="VE-Vorlage_week" align="Center" width="512">
 <\p>
 
 ***
@@ -187,7 +187,7 @@ Die default Einstellungen beim anlegen einer neuen Schicht sind:
   + 1x Team, immer das zuerst angelegte Team
   + 2x mindest Teilnehmer und 3x maximal Teilnehmer 
   + keine Treffpunkte und Ort angegeben <br/>
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_new.png" alt="VE-Vorlage_new" align="Center" width="160"> Detailansicht>> <img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_edit.png" alt="VE-Vorlage_edit" align="Center" width="256">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_new.png" alt="VE-Vorlage_new" align="Center" width="160"> Detailansicht>> <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_edit.png" alt="VE-Vorlage_edit" align="Center" width="256">
 
 **Schichtinhalte bearbeiten** <br/> Jede Schicht kann individuell bearbeitet werden.<br/>
 
@@ -212,7 +212,7 @@ Die default Einstellungen beim anlegen einer neuen Schicht sind:
  - Schicht kopieren:<br/> Diese Funktion erlaubt eine Schicht innerhalb der Vorlagewoche zu kopieren. Wähle denselben oder weitere Wochentage aus und kopiere die Schicht. Es werden immer die aktuellen Einstellungen der geöffneten Schicht kopiert. <br/>
 Kopiert man eine Schicht in denselben Wochentag, muss die Uhrzeit angepasst werden.<br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_copy.png" alt="VE-Vorlage_copy" align="Center" width="512"><img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_cop2.png" alt="VE-Vorlage_cop2" align="Center" width="200">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_copy.png" alt="VE-Vorlage_copy" align="Center" width="512"><img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_cop2.png" alt="VE-Vorlage_cop2" align="Center" width="200">
 <br/>
 <\p>
 
@@ -221,6 +221,6 @@ Kopiert man eine Schicht in denselben Wochentag, muss die Uhrzeit angepasst werd
 
 <br/>
 <p align="center">
-<img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_pre.png" align="Center" width="448" alt="VE-Vorlage_pre"><img src="/JWDeveloper/JWManagement/wiki/images/VE-Vorlage_pre2.png" align="Center" width="448" alt="VE-Vorlage_pre2">
+<img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_pre.png" align="Center" width="448" alt="VE-Vorlage_pre"><img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_pre2.png" align="Center" width="448" alt="VE-Vorlage_pre2">
 <br/>
 <\p>

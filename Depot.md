@@ -1,21 +1,21 @@
-Beschreibung der Depot-Funktion für Literatur
+Description of the depot function for literature
 
-Das Depot bietet zwei unterschiedliche Modus an, einen *einfachen* und einen *erweiterten* Modus.
-Bevor ein Depot angelegt wird, muss man sich für einen Modus entscheiden.
+The depot offers two different modes, one simple mode and one advanced mode.
+ Before adeposit is created, you have to choose a mode.
 
-- Beim **einfachen Modus** wird das System automatisch so konfiguriert, dass im Schichtbericht "Bücher & Bibeln", "Zeitschriften", usw. als Abgaben angegeben werden können.<br/>
+- When **the Simple Mode** , the system is automatically configured so that in the shiftreport "Books & Bibles", "Magazines" and so on can be given as donations.<br/>
 
-- Beim **erweiterten Modus** kannst du selbst definieren, welche Publikationen im Schichtbericht abgegeben werden können und wie viele davon auf Lager sind. Dadurch kannst du genau ermitteln, wie gut welche Publikationen und Sprachen laufen und hast mehr Möglichkeiten, das Inventar zielgerichtet zu optimieren.<br/>
+- With **Advanced Mode** you can define yourself which publications can be submitted in theshift report and how many of them are in stock. This will allow you to determine exactlyhow well which publications and languages  are running and have more options foroptimizing your inventory.<br/>
 <img src="/nikodemak/JWManagement/wiki/images/VD-Modus_0.png" alt="VD-Modus_0" align="Center" width="128">
 <br/>
 
-### Publikationen hinzufügen im *einfachen **Modus***
-`⚠️ Dieser Modus steht zur Zeit nicht zur Verfügung`
+### Add publications in  *the Simple **Mode***
+`⚠️ This mode is currently not available`
 
-### Publikationen hinzufügen im *erweiterten **Modus***
-Um eine Publikation hinzuzufügen, klicke auf den Button um alle verfügbaren Publikationen anzuzeigen.
-1. Wähle die gewünschten Publikationen die in deinem Depot vorhanden sind. 
-2. Klicke auf eine Publikation, um die Sprachen zu verwalten, in denen sie auf Lager ist.
+### Add publications in *Advanced **Mode***
+To add a publication, click on the button to show all available publications.
+1. Choose the desired publications that are in your portfolio. 
+2. Click on a publication to manage the languages  in which it is in stock..
 <br/>
 <img src="/nikodemak/JWManagement/wiki/images/VD-modus_erw.png" alt="VD-modus_erw" align="Center" width="128">
 <br/>
@@ -25,5 +25,5 @@ Um eine Publikation hinzuzufügen, klicke auf den Button um alle verfügbaren Pu
 <br/>
 <img src="/nikodemak/JWManagement/wiki/images/VD-Pub_1.png" alt="VD-Pub_1" align="Center" width="128">
 
-### Verwaltung des Depot mit Schichtberichte
-Jeder Teamleiter oder Ersatz-Teamleiter wird nach Ablauf der Schicht Endezeit aufgefordert einen Schichtbericht abzugeben. > siehe Schichtbericht. Der Teamleiter erfasst dabei alle abgegebenen Publikationen. Das Inventar reduziert sich jeweils um die Menge der abgegebenen Publikationen. Ein Teilnehmer mit der Projekt-Berechtigung *Literaturdiener* & *Schichtleiter* erkennen somit den Bedarf an Literatur für das Depot.
+### Management of the depot with shift reports
+Each team leader or replacement team leader is requested to submit a shift report at the endof the shift end time. > see shift report. The team leader records all submitted publications.The inventory is reduced by the amount of the published publications. A participant with theproject authorization Literature servant and shift supervisor thus recognizes the need forliterature for the depot.

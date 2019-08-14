@@ -7,7 +7,7 @@
  - [Overview](/nikodemak/JWManagement/wiki/Übersicht)
  - [Profile](/nikodemak/JWManagement/wiki/Profil)
  - [Info](/nikodemak/JWManagement/wiki/Infos)
- - [Layers](/nikodemak/JWManagement/wiki/Schichten)<br/>
+ - [Layers](/nikodemak/JWManagement/wiki/Layers)<br/>
 
 *Management Functions*
  - [Settings](/nikodemak/JWManagement/wiki/Einstellungen)

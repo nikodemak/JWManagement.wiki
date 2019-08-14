@@ -1,6 +1,6 @@
 [<img src="/nikodemak/JWManagement/wiki/images/logo.png" width="244">](/nikodemak/JWManagement/wiki/Home)
 ***
-   [German Version] (/JWDeveloper/JWManagement/wiki/Main)
+   [German Version] (/JWDeveloper/JWManagement/wiki)
 ***
 *User Functions*
  - [Registration](/nikodemak/JWManagement/wiki/Anmeldung)

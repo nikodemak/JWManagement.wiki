@@ -1,1 +1,1 @@
-1 admin Einstellung 
+1 Admin assigned, report any errors in the translation using e-mail

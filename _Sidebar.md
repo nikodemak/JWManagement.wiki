@@ -3,7 +3,7 @@
    [German Version](/JWDeveloper/JWManagement/wiki)
 ***
 *User Functions*
- - [Registration](/nikodemak/JWManagement/wiki/Anmeldung)
+ - [Registration](/nikodemak/JWManagement/wiki/Registration)
  - [Overview](/nikodemak/JWManagement/wiki/Übersicht)
  - [Profile](/nikodemak/JWManagement/wiki/Profil)
  - [Info](/nikodemak/JWManagement/wiki/Infos)

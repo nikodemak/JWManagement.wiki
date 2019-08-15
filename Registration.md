@@ -1,4 +1,4 @@
-With JW Management you usually only need a single account for several projects. Anadministrator of a project can add an existing user or create a new user and invite him with aninvitation email
+With JW Management you usually only need a single account for several projects. An administrator of a project can add an existing user or create a new user and invite him with an invitation email
 
 
 ### Create & invite new publisher
@@ -26,4 +26,4 @@ Https://jwmangement.org/login gives access to JW Management at all times.
 ### Terms of Use
 
 Each user of JW Management must agree to the [Nutzungsbedingungen ](https://www.jwmanagement.org/de/terms)und and the 
-[Privacy](https://www.jwmanagement.org/de/privacy) Policy. 
+[Privacy](https://www.jwmanagement.org/de/privacy) Policy.

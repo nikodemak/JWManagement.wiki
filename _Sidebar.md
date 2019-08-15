@@ -12,7 +12,7 @@
 *Management Functions*
  - [Settings](/nikodemak/JWManagement/wiki/Einstellungen)
  - [User](/nikodemak/JWManagement/wiki/Benutzer)
- - [Reports](/nikodemak/JWManagement/wiki/Berichte)
+ - [Reports](/nikodemak/JWManagement/wiki/Reports)
  - [Depot](/nikodemak/JWManagement/wiki/Depot)
  - [Notes](/nikodemak/JWManagement/wiki/Notizen)<br/>
 ***

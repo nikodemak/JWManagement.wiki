@@ -10,7 +10,7 @@
  - [Layers](/nikodemak/JWManagement/wiki/Layers)<br/>
 
 *Management Functions*
- - [Settings](/nikodemak/JWManagement/wiki/Einstellungen)
+ - [Settings](/nikodemak/JWManagement/wiki/Settings)
  - [User](/nikodemak/JWManagement/wiki/Benutzer)
  - [Reports](/nikodemak/JWManagement/wiki/Reports)
  - [Depot](/nikodemak/JWManagement/wiki/Depot)

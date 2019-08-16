@@ -1,17 +1,17 @@
-Beschreibung des Verwaltungsbereich eines Projekts:
-- **<a href="#1">Allgemeine Einstellungen</a>**
-- **<a href="#2">Verwalten von Tags</a>**
-- **<a href="#3">Verwalten von Teams</a>**
-- **<a href="#4">Verwalten von Treffpunkte</a>**
-- **<a href="#5">Verwalten von Vorlagenwochen</a>**
-- **<a href="#6">Verwalten von Schichten</a>**
+Description of the management area of  a project:
+- **<a href="#1">General Settings</a>**
+- **<a href="#2">Manage tags</a>**
+- **<a href="#3">Manage Teams</a>**
+- **<a href="#4">Manage meeting points</a>**
+- **<a href="#5">Manage template weeks</a>**
+- **<a href="#6">Manage layers</a>**
 
 
-### <a Name="1"/> Allgemeine Einstellungen <br/>
+### <a Name="1"/> General Settings <br/>
 
-- **Projektname**: Der Projektname ist in den meisten Fällen der Name der Versammlung. Bei größeren Projekten beschreibt er den Namen der Stadt, in der das Projekt durchgeführt wird. Hat das Projekt nicht direkt mit dem Trolley-Dienst zu tun, kann die Art des Dienstes mit in den Namen aufgenommen werden.<br/> 
-- **E-Mail-Adresse**: Bei E-Mails zu angenommenen Schichten, Teamleiter-Aktualisierungen etc. wird diese E-Mail Adresse als replyTo gesetzt. Antworten Verkündiger auf diese Mails, landen die Antworten im Postfach dieser E-Mail Adresse. Außerdem wird diese E-Mail Adresse z.B. bei kurzfristigen Absagen informiert. <br/> 
-- **Sprache**: (Deutsch, Englisch) Auswahl der Benachrichtigungssprache beim versenden von E-Mails.
+- **Project name**: In most cases, the project name is the name of the assembly. For largerprojects, it describes the name of the city in which the project is carried out. If the projectis not directly related to the trolley service, the type of service may be included in the name.<br/> 
+- **E-Mail Adress**: For e-mails concerning accepted shifts, team leader updates etc. this e-mail address will be set as replyTo. Answers to these emails, the answers will end up in the mailbox of this e-mail address. In addition, this e-mail address is informed, forexample, in case of short-term cancellations. <br/> 
+- **Language**: (German, Englisch) Selection of the notification language when sending e-mails.
 
 <p align="Center">
 <kbd>
@@ -19,7 +19,7 @@ Beschreibung des Verwaltungsbereich eines Projekts:
 
 ### <a Name="2"/> Tags <br/>
 
-Jedes Projekt benötigt mindestens einen Tag, um Schichten anzulegen. Die Teilnehmer des Projekts, werden den Tags mit verschiedenen Rollen zugewiesen. Mit Tags können verschiedene Tätigkeiten abgebildet werden (z.B. Trolleydienst, Infostand, Ordnungsdienst, etc.). Das Aufteilen von Schichten in verschiedene Tags mag besonders dann Sinn machen, wenn sich die Schichten zeitlich überschneiden würden. In jedem Tag kann eine Reihe von Vorlagewochen definiert werden. Über den Automatismus kann das System die Schichten in den angegebenen Abständen selbstständig anlegen.(Automatismus ist noch nicht Verfügbar).
+Each project needs at least one day to create shifts. The participants of the project areassigned to the tags with different roles. Different activities can be mapped with tags (egtrolley service, information stand, order service, etc.). Splitting layers into different tags maymake sense if the layers overlap in time. Each day can be used to define a series of templateweeks. The automatism allows the system to create the layers independently at the specifiedintervals (automatism is not yet available). 
 <br/>
 <p align="Center">
 <kbd>
@@ -28,8 +28,8 @@ Jedes Projekt benötigt mindestens einen Tag, um Schichten anzulegen. Die Teilne
 <br/>
 <br/>
 
-- **Tag anlegen und bearbeiten:**<br/>
-Füge mit dem Plus-Symbol einen Tag hinzu. <br/>
+- **Create and Edit a Tag:**<br/>
+Add a day with the plus symbol. <br/>
 <p align="center">
 <kbd>
 <img src="/nikodemak/JWManagement/wiki/images/VE-Tags_new.png" alt="VE-Tags_new" align="Center" width="256">
@@ -38,7 +38,7 @@ Füge mit dem Plus-Symbol einen Tag hinzu. <br/>
 <br/>
 
 
-- **Bild:**<br/>Ein Tag definiert sich durch einen eindeutigen Namen und kann je nach Tätigkeitsbereich mit einem passenden Bild ergänzt werden. 
+- **Picture:**<br/>A tag is defined by a unique name and can be supplemented with a suitable picturedepending on the field of activity. The following pictures are available:
 Es sind folgende Bilder vorhanden:<br/>
 <p align="center">
 <kbd>
@@ -89,9 +89,8 @@ Treffpunkte
 </kbd>
 <\p>
 
-- **Vorlagewoche anlegen und bearbeiten:**<br/>
-Lege mit dem Plus-Symbol eine neue Vorlagewoche an und verwende einen eindeutigen Namen.
-Tippe auf die Vorlagewoche um diese Schicht zu bearbeiten, den Namen der Vorlagewoche zu ändern oder um die Vorlagewoche zu löschen.<br/>
+- **Create and edit a template week:**<br/>
+Create a new template week with the plus symbol and use a uniquename. Tap on the template week to edit this layer, change the name of the templateweek, or delete the template week.<br/>
 
 <p align="center">
 <kbd>
@@ -103,8 +102,8 @@ Tippe auf die Vorlagewoche um diese Schicht zu bearbeiten, den Namen der Vorlage
 <br/>
 <\p>
 
-- **Aktion:** <br/>
-Mit dem Löscheimer-Symbol wird ein Tag gelöscht. 
+- **Action:** <br/>
+The delete bucket icon deletes a tag.
 
 <p align="center">
 <br/>
@@ -113,25 +112,25 @@ Mit dem Löscheimer-Symbol wird ein Tag gelöscht.
 
 
 ### <a Name="3"/> Teams <br/>
-Jedes Projekt benötigt mindestens ein Team, um Schichten anzulegen. Innerhalb einer Schicht kann es mehrere Teams geben. Ein Team beschreibt einen Teilbereich einer Schicht auf dem sich ein Teilnehmer bewerben kann. <br/>
+Each project needs at least one team to create shifts. There can be several teams within ashift. A team describes a section of a shift on which a participant can apply. <br/>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Teams_0.png" alt="VE-Teams_0" align="Center" width="512">
 <br/>
 <\p>
 
-- **Team anlegen und bearbeiten:**<br/>
-Über das Plus-Symbol wird ein weiteres Team angelegt. Ein Team definiert sich durch einen eindeutigen Namen.<br/>
+- **Create and edit a team::**<br/>
+The plus symbol is used to create another team. A team is defined by a unique name.<br/>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Teams_new.png" alt="VE-Teams_New" align="Center" width="512">
 <br/>
 <\p>
 
-- **Bild:**<br/>
-Pro Team kann ein Bild hochgeladen werden, dieses Bild können sich Verkündiger anschauen.
+- **Picture:**<br/>
+Teams can be uploaded a picture, this picture can be seen by publishers.
 - **Link:**<br/>
-Das Bild läßt sich mit einem Link verknüpfen, um weiter Informationen zu Folgen. 
-- **Beschreibung:** <br/>Beschreibe pro Team kurze Handlungsanweisung und wichtige Informationen.
-- **Aktion:** <br/>Mit dem Löscheimer-Symbol wird ein Team gelöscht. 
+The image can be linked to a link for further information.
+- **Description:** <br/>Describe short instructions and important information for each team.
+- **Action:** <br/>The delete bucket icon deletes a team.
 <br/>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" alt="VE-Teams_1" align="Center" width="400">
@@ -140,37 +139,37 @@ Das Bild läßt sich mit einem Link verknüpfen, um weiter Informationen zu Folg
 <\p>
 
 ***
-### <a Name="4"/> Treffpunkte <br/>
-In jeder Schicht können die Teams Treffpunkte zugewiesen bekommen. Dadurch können Übergabepunkte bei Schichtwechsel bestimmt werden und die einzelnen Teams können sich unabhängig voneinander treffen. Das kann sinnvoll sein, wenn die Routen der Teams so weit voneinander entfernt sind, dass ein gemeinsamer Treffpunkt für die ganze Schicht zu zeitintensiv wäre. Ein Treffpunkt definiert sich durch einen eindeutigen Namen und kann in jedem Team in folgenden 3 Bereichen zugewiesen werden:
- 1. Definiert ein Start–Treffpunkt mit der Startzeit der Schicht
- 2. Definiert ein Ziel–Treffpunkt mit der Endzeit der Schicht
- 3. Definiert ein Ort als Treffpunkt ohne Angaben von Zeiten<br/>
+### <a Name="4"/> Meeting Places <br/>
+The teams can be assigned meeting points in each shift. This allows transfer points to bedetermined at shift changes and the individual teams can meet independently. This can beuseful if the routes of the teams are so far apart that a common meeting point for the entireshift would be too time-consuming. A meeting point is defined by a unique name and can beassigned to each team in the following 3 areas:
+ 1. Defines a startup meeting point with the start time of the shift
+ 2. Defines a target rendezvous with the end time of the shift
+ 3. Defines a place as a meeting place without dates<br/>
 
-<kbd>💡 Ändert man die Treffpunkte/Orte in der Wochenvorlage, hat das keine Auswirkung auf bereits angelegten Schichten im Live-Modus
+<kbd>💡 Changing the meeting points / locations in the week template has no effect on already created layers in live mode
 </kbd>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Treff_0.png" alt="VE-Treff_0" align="Center" width="512">
 <br/><\p>
 
-- **Treffpunkte anlegen und bearbeiten:**<br/>
-Über das Plus-Symbol wird ein Treffpunkt angelegt.<br/>
+- **Create and edit meeting points:**<br/>
+A meeting point is created via the plus symbol.<br/>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Treff_new.png" alt="VE-Treff_new" align="Center" width="256">
 <br/><\p>
 
-- **Bild** <br/> Pro Treffpunkt kann optional ein Bild hochladen werden.<br/>
+- **Pictures** <br/>Meeting Places can optionally be uploaded an Picture.<br/>
 <p align="center">
 <br/><\p>
 
-- **Aktion:** <br/> Mit dem Löscheimer-Symbol wird ein Treffpunkt gelöscht.<br/>
+- **Action:** <br/> The delete bucket icon deletes a meeting point.<br/>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Treff_1.png" alt="VE-Treff_1" align="Center" width="400">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Treff_pic.png" alt="VE-Treff_pic" align="Center" width="200">
 <br/><\p>
 
 ***
-### <a Name="5"/>Vorlagewoche<br/>
-Mit einer Vorlagewoche wird für eine ganze Woche verschiedene Schichten erstellt. Eine Vorlagewoche wird benötigt, um wiederkehrenden Schichten anzulegen. Über ein Automatismus können Vorlagenwochen automatisch angelegt werden. Pro Wochentag fügt man mit dem Plus-Symbol eine Schicht hinzu.<br/>
+### <a Name="5"/>Template Week<br/>
+A template week will create different layers for a whole week. A template week is needed tocreate recurring layers. Automated templates allow you to automatically create templateweeks. For each day of the week, add a layer with the plus symbol.<br/>
 
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_week.png" alt="VE-Vorlage_week" align="Center" width="512">

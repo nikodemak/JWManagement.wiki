@@ -8,7 +8,7 @@
   <br><br>
 
 ***
-### User Functions 
+### User Functions
 
 <p align="center">
 
@@ -27,11 +27,11 @@
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Notizen.png alt="Notizen" width=128>][8]</kbd>
 
 [1]: https://github.com/nikodemak/JWManagement/wiki/Infos
-[2]: https://github.com/nikodemak/JWManagement/wiki/Schichten
+[2]: https://github.com/nikodemak/JWManagement/wiki/Shifts
 [3]: https://github.com/nikodemak/JWManagement/wiki/Home#1
-[4]: https://github.com/nikodemak/JWManagement/wiki/Einstellungen 
-[5]: https://github.com/nikodemak/JWManagement/wiki/Benutzer 
+[4]: https://github.com/nikodemak/JWManagement/wiki/Einstellungen
+[5]: https://github.com/nikodemak/JWManagement/wiki/Benutzer
 [6]: https://github.com/nikodemak/JWManagement/wiki/Berichte
-[7]: https://github.com/nikodemak/JWManagement/wiki/Depot 
+[7]: https://github.com/nikodemak/JWManagement/wiki/Depot
 [8]: https://github.com/nikodemak/JWManagement/wiki/Notizen
 ***

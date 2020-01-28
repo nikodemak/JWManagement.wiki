@@ -5,7 +5,7 @@ The following reports are recorded:
 - Number of Bibles, Journals, Treatises, Books, Brochures, and Videos Shown.
 
 **What was achieved**
-- Number of conducted conversations, forwarded addresses, hours used, read Bible texts,shifts that took place and missing team reports.
+- Number of conducted conversations, forwarded addresses, hours used, read Bible texts, shifts that took place and missing team reports.
 - Show: shows the missing layers.
 
 **Member**
@@ -18,4 +18,3 @@ The following reports are recorded:
 The Show function displays these reports
 
 The entire month can be exported as csv and edited with a spreadsheet program.
-

@@ -11,15 +11,15 @@
 
 *Management Functions*
  - [Settings](/nikodemak/JWManagement/wiki/Settings)
- - [User](/nikodemak/JWManagement/wiki/Benutzer)
+ - [User](/nikodemak/JWManagement/wiki/User)
  - [Reports](/nikodemak/JWManagement/wiki/Reports)
  - [Depot](/nikodemak/JWManagement/wiki/Depot)
- - [Notes](/nikodemak/JWManagement/wiki/Notizen)<br/>
+ - [Notes](/nikodemak/JWManagement/wiki/Notes)<br/>
 ***
 
 **Get help**
 + [Application Forms](/nikodemak/JWManagement/wiki/Bewerben)
-+ [Fast Shift](/nikodemak/JWManagement/wiki/Schnelle-Schicht#1)<br/>
++ [Fast Shift](/nikodemak/JWManagement/wiki/Fast-Shift#1)<br/>
 
 For a trolley service:
 + [Preparation](/nikodemak/JWManagement/wiki/Trolley#1)<br/>

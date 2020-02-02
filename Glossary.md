@@ -18,24 +18,24 @@
 
 ### <a Name="E"/> E
 
-<a Name="Ersatz-Teamleiter"/> **Ersatz-Teamleiter**
-- Ein Ersatz-Teamleiter wird für die Zusage einer Schicht benötigt. Er wird einem Bewerber mit Teilnehmer-Rolle bevorzugt und ist einem Teamleiter untergeordnet. Er muss den Schichtbericht nur ausfüllen, wenn ein Schichteinteiler oder Schichtleiter ihn dazu berechtigt.
+<a Name="Substitute Teamleader"/> **Substitute Teamleader**
+- Substitute Teamleaders are preferred over participants and can fill out reports.
 ***
 ### <a Name="S"/> S
-<a Name="Schicht"/> **Schicht**
-- Eine Schicht ist immer einem Tag zugeordnet. Hat eine Start und Endzeit und beinhaltet mindestens ein Team
+<a Name="Shift"/> **Shift**
+- Shift has a start and ending time, and needs to be assigned to a Tag and a Team.
 
 ***
 ### <a Name="T"/> T
-<a Name="Tag"/> **Tag** *englisch - Substantiv das Etikett: label, tag, sticker, tab*
-- Ein *tag* bindet die Schichten im Kalender mit den zugewiesenen Teilnehmer.
+<a Name="Tag"/> **Tag**
+- Tags bind together Shifts and Participants.
 
 <a Name="Team"/> **Team**
-- Ein Team beschreibt eine Route oder Aufgabenbereich und ist einer Schicht zugewiesen.
+- Teams can represent different routes or locations.
 
-<a Name="Teamleiter"/> **Teamleiter**
-- Ein Teamleiter wird für die Zusage einer Schicht benötigt. Er wird einem Bewerber mit Teilnehmer-Rolle bevorzugt und muss den Schichtbericht ausfüllen.
+<a Name="Teamleader"/> **Teamleader**
+- There must be atleast one teamleader per shift. Teamleaders are preferred over participants and can fill out reports.
 
-<a Name="Teilnehmer"/> **Teilnehmer**
-- Ein Teilnehmer kann sich auf jede Schicht bewerben, denen er zugewiesen wurde. Seine Zusagen ist abhängig von Teamleiter und Schichteinteiler oder Schichtleiter.
+<a Name="Participant"/> **Participant**
+- Participants can request participation in shifts they are assigned to.
 ***

@@ -23,7 +23,7 @@
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-setting.png alt="Settings" width=128>][4]</kbd>
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-user.png alt="User" width=128>][5]</kbd>
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Berichte.png alt="Reports" width=128>][6]</kbd>
-<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Depot.png alt="Depot" width=128>][7]</kbd>
+<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Depot.png alt="Store" width=128>][7]</kbd>
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Notizen.png alt="Notes" width=128>][8]</kbd>
 
 [1]: https://github.com/nikodemak/JWManagement/wiki/Info
@@ -32,6 +32,6 @@
 [4]: https://github.com/nikodemak/JWManagement/wiki/Settings
 [5]: https://github.com/nikodemak/JWManagement/wiki/User
 [6]: https://github.com/nikodemak/JWManagement/wiki/Reports
-[7]: https://github.com/nikodemak/JWManagement/wiki/Depot
+[7]: https://github.com/nikodemak/JWManagement/wiki/Store
 [8]: https://github.com/nikodemak/JWManagement/wiki/Notes
 ***

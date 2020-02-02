@@ -13,7 +13,7 @@
  - [Settings](/nikodemak/JWManagement/wiki/Settings)
  - [User](/nikodemak/JWManagement/wiki/User)
  - [Reports](/nikodemak/JWManagement/wiki/Reports)
- - [Depot](/nikodemak/JWManagement/wiki/Depot)
+ - [Store](/nikodemak/JWManagement/wiki/Store)
  - [Notes](/nikodemak/JWManagement/wiki/Notes)<br/>
 ***
 

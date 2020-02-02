@@ -7,7 +7,7 @@
  - [Overview](/nikodemak/JWManagement/wiki/Übersicht)
  - [Profile](/nikodemak/JWManagement/wiki/Profil)
  - [Info](/nikodemak/JWManagement/wiki/Infos)
- - [Layers](/nikodemak/JWManagement/wiki/Layers)<br/>
+ - [Shifts](/nikodemak/JWManagement/wiki/Shifts)<br/>
 
 *Management Functions*
  - [Settings](/nikodemak/JWManagement/wiki/Settings)
@@ -24,7 +24,7 @@
 For a trolley service:
 + [Preparation](/nikodemak/JWManagement/wiki/Trolley#1)<br/>
 + [Template Week](/nikodemak/JWManagement/wiki/Trolley#2)<br/>
-+ [Create Layers](/nikodemak/JWManagement/wiki/Trolley#3)<br/>
++ [Create Shifts](/nikodemak/JWManagement/wiki/Trolley#3)<br/>
 
 
 For a security service:

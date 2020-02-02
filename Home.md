@@ -13,18 +13,18 @@
 <p align="center">
 
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Info.png alt="Info" width=128>][1]</kbd>
-<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Schichten.png alt="Shifts" width=128>][2]</kbd>
+<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Shifts.png alt="Shifts" width=128>][2]</kbd>
 </p>
 
 ***
 ### Management Functions
 
 
-<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-setting.png alt="Settings" width=128>][4]</kbd>
+<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-settings.png alt="Settings" width=128>][4]</kbd>
 <kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-user.png alt="User" width=128>][5]</kbd>
-<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Berichte.png alt="Reports" width=128>][6]</kbd>
-<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Depot.png alt="Store" width=128>][7]</kbd>
-<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Notizen.png alt="Notes" width=128>][8]</kbd>
+<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Reports.png alt="Reports" width=128>][6]</kbd>
+<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Store.png alt="Store" width=128>][7]</kbd>
+<kbd>[<img src=/nikodemak/JWManagement/wiki/images/Icon-Notes.png alt="Notes" width=128>][8]</kbd>
 
 [1]: https://github.com/nikodemak/JWManagement/wiki/Info
 [2]: https://github.com/nikodemak/JWManagement/wiki/Shifts

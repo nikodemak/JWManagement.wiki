@@ -1,7 +1,7 @@
-Each [Shift](/nikodemak/JWManagement/wiki/Glossar#Schicht) is part of a [Tag](/nikodemak/JWManagement/wiki/Glossar#Tag). The publisher sees only the layers that match their assigned tags. By tapping on a shift, all appointments of the current week open. The 'Show All' feature displays all assigned shifts with their appointments in parallel.
+Each [Shift](/nikodemak/JWManagement/wiki/Glossar#Schicht) is part of a [Tag](/nikodemak/JWManagement/wiki/Glossar#Tag). the publisher sees only the shifts that match their assigned tags. By clicking/tapping on a shift, all appointments of the current week open. The 'Show All' feature displays all assigned shifts with their appointments in parallel.
 
-**<a href="#1">How to change the calendar view?</a>**<br/>
-**<a href="#2">How does the calendar navigation work?</a>**<br/>
+**<a href="#1">How to change the "Shifts" view?</a>**<br/>
+**<a href="#2">How does the "Shifts" page navigation work?</a>**<br/>
 **<a href="#3">How are the tags shown or hidden?</a>**<br/>
 **<a href="#7">Which functions are available in one shift?</a>**<br/>
 **<a href="#4">How do I edit a shift?</a>**<br/>
@@ -11,20 +11,20 @@ Each [Shift](/nikodemak/JWManagement/wiki/Glossar#Schicht) is part of a [Tag](/n
 
 ***
 
-### <a Name="1"/> Calendar view <br/>
+### <a Name="1"/> 'Shifts' view <br/>
 With a desktop PC or tablet, the appointments are displayed in a 7 day calendar Monday through Sunday. With a smartphone, the appointments are displayed one below the other. The calendar view can be displayed in two ways, and there are two eye icons in the menu:
-- Closed eye icon: Only the start and end times of the shifts are shown.
+- Crossed eye icon: Only the start and end times of the shifts are shown.
 - Open eye icon: The start and end times of shifts and all teams with participants are displayed.
 
-### <a Name="2"/> Calendar navigation <br/>
+### <a Name="2"/> 'Shifts' page navigation <br/>
 With the arrows left or right you change the week up or down. In the middle drop-down menu, the current week is displayed and you can switch directly to a desired week.
 
 ### <a Name="3"/> Show and hide tags <br/>
-The right-hand drop-down menu allows tags to be hidden or hidden. The "seeing eye" stands for "show shifts of this tag", the crossed out eye stands for "hide shifts of this tag". If multiple tags are displayed at the same time, the name of the tag to which the shift belongs is displayed within the shift.
+The right-hand drop-down menu allows tags to be hidden or hidden. The "open eye" icon stands for "show shifts of this tag", the "crossed eye" icon stands for "hide shifts of this tag". If multiple tags are displayed at the same time, the name of the tag to which the shift belongs is displayed within the shift.
 ***
 `Only for shift supervisor and administrator`
 ### <a Name="4"/> Edit shifts <br/>
-The shifts can be edited **Live** in the calendar via the tool symbol . Existing shifts can be adapted and extended. With the blue plus symbol you add another shift.<br/>
+The shifts can be edited **Live** in the calendar via the wrench symbol. Existing shifts can be edited and you can add another shift with the blue plus symbol.<br/>
 <kbd>⚠️ The 'Delete All' feature deletes **all** appointments from **all** shifts that are **currently visible**.</kbd><br/>
 ### <a Name="5"/> Create shifts from a template week <br/>
 For regularly repeating shifts, a template week is created in each day. This serves as a template for creating a shift per week. <br/>
@@ -32,7 +32,7 @@ In the drop-down menu of the weekly ad you can create a "New week" in the last l
 ***
 `Only for shift scheduler, shift supervisor and administrator`<br/>
 ### <a Name="6"/> Appointments sent via paper plane  
-The paper plane symbol can be used to notify the accepted publishers by e-mail. The notification is made for all appointments per shift. If you open a layer, the color of the paper plane changes behind each publisher:
+The paper plane symbol can be used to notify the accepted publishers by e-mail. The notification is made for all appointments per shift. If you open a shift, the color of the paper plane changes behind each publisher:
 - White paper plane = appointment not sent
 - blue paper plane = appointment sent
 ***

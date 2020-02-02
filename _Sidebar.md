@@ -35,4 +35,4 @@ For a security service:
 
 
 ***
- - [Glossary](/nikodemak/JWManagement/wiki/Glossar)
+ - [Glossary](/nikodemak/JWManagement/wiki/Glossary)

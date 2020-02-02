@@ -6,7 +6,7 @@
  - [Registration](/nikodemak/JWManagement/wiki/Registration)
  - [Overview](/nikodemak/JWManagement/wiki/Overview)
  - [Profile](/nikodemak/JWManagement/wiki/Profil)
- - [Info](/nikodemak/JWManagement/wiki/Infos)
+ - [Info](/nikodemak/JWManagement/wiki/Info)
  - [Shifts](/nikodemak/JWManagement/wiki/Shifts)<br/>
 
 *Management Functions*

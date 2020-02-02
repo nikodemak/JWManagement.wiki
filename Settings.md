@@ -9,9 +9,9 @@ Description of the management area of  a project:
 
 ### <a Name="1"/> General Settings <br/>
 
-- **Project name**: In most cases, the project name is the name of the assembly. For largerprojects, it describes the name of the city in which the project is carried out. If the projectis not directly related to the trolley service, the type of service may be included in the name.<br/> 
-- **E-Mail Adress**: For e-mails concerning accepted shifts, team leader updates etc. this e-mail address will be set as replyTo. Answers to these emails, the answers will end up in the mailbox of this e-mail address. In addition, this e-mail address is informed, forexample, in case of short-term cancellations. <br/> 
-- **Language**: (German, Englisch) Selection of the notification language when sending e-mails.
+- **Project name**: In most cases, the project name is the name of the assembly. For larger projects, it describes the name of the city in which the project is carried out. If the project is not directly related to the trolley service, the type of service may be included in the name.<br/>
+- **E-Mail Adress**: For e-mails concerning accepted shifts, team leader updates etc. this e-mail address will be set as reply To. Answers to these emails, the answers will end up in the mailbox of this e-mail address. In addition, this e-mail address is informed, for example, in case of short-term cancellations. <br/>
+- **Language**: (German, English) Selection of the notification language when sending e-mails.
 
 <p align="Center">
 <kbd>
@@ -19,7 +19,7 @@ Description of the management area of  a project:
 
 ### <a Name="2"/> Tags <br/>
 
-Each project needs at least one day to create shifts. The participants of the project areassigned to the tags with different roles. Different activities can be mapped with tags (egtrolley service, information stand, order service, etc.). Splitting layers into different tags maymake sense if the layers overlap in time. Each day can be used to define a series of templateweeks. The automatism allows the system to create the layers independently at the specifiedintervals (automatism is not yet available). 
+Each project needs at least one day to create shifts. The participants of the project are assigned to the tags with different roles. Different activities can be mapped with tags (eg. trolley service, information stand, order service, etc.). Splitting layers into different tags may make sense if the layers overlap in time. Each day can be used to define a series of template weeks. The automatism allows the system to create the layers independently at the specified intervals (automatism is not yet available).
 <br/>
 <p align="Center">
 <kbd>
@@ -38,7 +38,7 @@ Add a day with the plus symbol. <br/>
 <br/>
 
 
-- **Picture:**<br/>A tag is defined by a unique name and can be supplemented with a suitable picturedepending on the field of activity. The following pictures are available:
+- **Picture:**<br/>A tag is defined by a unique name and can be supplemented with a suitable picture depending on the field of activity. The following pictures are available:
 Es sind folgende Bilder vorhanden:<br/>
 <p align="center">
 <kbd>
@@ -47,7 +47,7 @@ Personen
 </kbd>
 <kbd>
 <img src="/nikodemak/JWManagement/wiki/images/Icon-Trolley.png" alt="Trolley" align="Center" width="128"><br/>
-Trolley 
+Trolley
 </kbd>
 <kbd>
 <img src="/nikodemak/JWManagement/wiki/images/Icon-Infostand.png" alt="Infostand" align="Center" width="128"><br/> Infostand
@@ -90,7 +90,7 @@ Treffpunkte
 <\p>
 
 - **Create and edit a template week:**<br/>
-Create a new template week with the plus symbol and use a uniquename. Tap on the template week to edit this layer, change the name of the templateweek, or delete the template week.<br/>
+Create a new template week with the plus symbol and use a unique name. Tap on the template week to edit this layer, change the name of the template week, or delete the template week.<br/>
 
 <p align="center">
 <kbd>
@@ -112,7 +112,7 @@ The delete bucket icon deletes a tag.
 
 
 ### <a Name="3"/> Teams <br/>
-Each project needs at least one team to create shifts. There can be several teams within ashift. A team describes a section of a shift on which a participant can apply. <br/>
+Each project needs at least one team to create shifts. There can be several teams within a shift. A team describes a section of a shift on which a participant can apply. <br/>
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Teams_0.png" alt="VE-Teams_0" align="Center" width="512">
 <br/>
@@ -140,7 +140,7 @@ The image can be linked to a link for further information.
 
 ***
 ### <a Name="4"/> Meeting Places <br/>
-The teams can be assigned meeting points in each shift. This allows transfer points to bedetermined at shift changes and the individual teams can meet independently. This can beuseful if the routes of the teams are so far apart that a common meeting point for the entireshift would be too time-consuming. A meeting point is defined by a unique name and can beassigned to each team in the following 3 areas:
+The teams can be assigned meeting points in each shift. This allows transfer points to be determined at shift changes and the individual teams can meet independently. This can be useful if the routes of the teams are so far apart that a common meeting point for the entire shift would be too time-consuming. A meeting point is defined by a unique name and can be assigned to each team in the following 3 areas:
  1. Defines a startup meeting point with the start time of the shift
  2. Defines a target rendezvous with the end time of the shift
  3. Defines a place as a meeting place without dates<br/>
@@ -169,7 +169,7 @@ A meeting point is created via the plus symbol.<br/>
 
 ***
 ### <a Name="5"/>Template Week<br/>
-A template week will create different layers for a whole week. A template week is needed tocreate recurring layers. Automated templates allow you to automatically create templateweeks. For each day of the week, add a layer with the plus symbol.<br/>
+A template week will create different layers for a whole week. A template week is needed to create recurring layers. Automated templates allow you to automatically create template weeks. For each day of the week, add a layer with the plus symbol.<br/>
 
 <p align="center">
 <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_week.png" alt="VE-Vorlage_week" align="Center" width="512">
@@ -178,13 +178,13 @@ A template week will create different layers for a whole week. A template week i
 ***
 
 ### <a Name="6"/>Schicht<br/>
-Eine Schicht kann man im Live-Modus oder in einer Vorlagewoche erstellen. 
+Eine Schicht kann man im Live-Modus oder in einer Vorlagewoche erstellen.
 Die default Einstellungen beim anlegen einer neuen Schicht sind:
   + von 10 Uhr bis 12 Uhr
   + Projekt-Tag in dem diese Schicht angelegt wird
   + Einteilung auf "Sofort zusagen"
   + 1x Team, immer das zuerst angelegte Team
-  + 2x mindest Teilnehmer und 3x maximal Teilnehmer 
+  + 2x mindest Teilnehmer und 3x maximal Teilnehmer
   + keine Treffpunkte und Ort angegeben <br/>
 <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_new.png" alt="VE-Vorlage_new" align="Center" width="160"> Detailansicht>> <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_edit.png" alt="VE-Vorlage_edit" align="Center" width="256">
 
@@ -205,7 +205,7 @@ Die default Einstellungen beim anlegen einer neuen Schicht sind:
 
 
 **Erweiterte Schichtbearbeitungsfunktionen** <br/>
- 
+
  - Schicht löschen: <br/> Hiermit wird die gewählte Schicht gelöscht.
 
  - Schicht kopieren:<br/> Diese Funktion erlaubt eine Schicht innerhalb der Vorlagewoche zu kopieren. Wähle denselben oder weitere Wochentage aus und kopiere die Schicht. Es werden immer die aktuellen Einstellungen der geöffneten Schicht kopiert. <br/>

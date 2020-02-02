@@ -4,7 +4,7 @@
 ***
 *User Functions*
  - [Registration](/nikodemak/JWManagement/wiki/Registration)
- - [Overview](/nikodemak/JWManagement/wiki/Übersicht)
+ - [Overview](/nikodemak/JWManagement/wiki/Overview)
  - [Profile](/nikodemak/JWManagement/wiki/Profil)
  - [Info](/nikodemak/JWManagement/wiki/Infos)
  - [Shifts](/nikodemak/JWManagement/wiki/Shifts)<br/>
@@ -18,8 +18,8 @@
 ***
 
 **Get help**
-+ [Application Forms](/nikodemak/JWManagement/wiki/Bewerben)
-+ [Fast Shift](/nikodemak/JWManagement/wiki/Fast-Shift#1)<br/>
++ [Application](/nikodemak/JWManagement/wiki/Applications)
++ [Basic Shift](/nikodemak/JWManagement/wiki/Basic-Shift#1)<br/>
 
 For a trolley service:
 + [Preparation](/nikodemak/JWManagement/wiki/Trolley#1)<br/>
@@ -28,10 +28,10 @@ For a trolley service:
 
 
 For a security service:
-+ [First Steps](/nikodemak/JWManagement/wiki/Ordnungsdienst#1)<br/>
-+ [template week](/nikodemak/JWManagement/wiki/Ordnungsdienst#2)<br/>
-+ [Meeting Places](/nikodemak/JWManagement/wiki/Ordnungsdienst#3)<br/>
-+ [Team Description](/nikodemak/JWManagement/wiki/Ordnungsdienst#4)<br/>
++ [First Steps](/nikodemak/JWManagement/wiki/Security_service#1)<br/>
++ [template week](/nikodemak/JWManagement/wiki/Security_service#2)<br/>
++ [Meeting Places](/nikodemak/JWManagement/wiki/Security_service#3)<br/>
++ [Team Description](/nikodemak/JWManagement/wiki/Security_service#4)<br/>
 
 
 ***

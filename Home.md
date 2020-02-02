@@ -2,9 +2,9 @@
 <p align="center">
   <b>Official Website</b>
   <br>
-  <a href="https://jwmanagement.org/de/welcome">Homepage</a> |
-  <a href="https://jwmanagement.org/de/login">Login</a> |
-  <a href="https://jwmanagement.org/de/forgot">Password Reset</a>
+  <a href="https://www.jwmanagement.org">Homepage</a> |
+  <a href="https://www.jwmanagement.org/en-US/signin">Sign in</a> |
+  <a href="https://www.jwmanagement.org/en-US/forgot">Password Reset</a>
   <br><br>
 
 ***

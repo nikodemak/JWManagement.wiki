@@ -1,5 +1,5 @@
 The examples described here are used to learn and understand the shift system of jwmanagement.org<Br/><Br/>
->### Beschreibung eines Beispiels:
+>### For example:
 > A weekly shift for the inner city of "Schönhausen" is to be created for the trolley service. Every Monday and Tuesday from 10 a.m. to 12 p.m..<br/> The shift should be confirmed immediately for a minimum of 2x publishers and a maximum of 3x publishers. There should be two meeting points: Start at "Town Hall" and end at "Market Square". The shift should have additional informations and a link to the route to google maps. 
 ## <a Name="1"/>3 Steps to prepare
 > ### 1. Create a tag

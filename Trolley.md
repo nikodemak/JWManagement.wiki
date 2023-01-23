@@ -26,10 +26,10 @@ The examples described here are used to learn and understand the shift system of
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Treff_1.png" align="Center" width="448"><img src="/nikodemak/JWManagement/wiki/images/VE-Treff_pic.png" align="Center" width="160"><br/>
 
 ***
-## <a Name="2"/>Vorlagewoche erstellen<br/>
-> ### 1. Eine Vorlagewoche hinzufügen 
+## <a Name="2"/>Add template week<br/>
+> ### 1. Add a template week 
 >> `Übersicht/Verwaltung/Einstellungen/Tag`<br/>
-Füge im Tag mit dem Plus-Symbol eine neue Vorlagewoche hinzu und definiere einen Namen! Zum Beispiel "Wöchentlich".<br/>
+Add a template week using the "+" symbol in the tag section and name it. For example "weekly".<br/>
 ><img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vnew.png" align="Center" width="256"><br/>
 >### 2. Vorlagewoche bearbeiten<br/>
 >>- Bearbeite die Vorlagewoche mit dem Werzeug-Symbol "🔧Schicht bearbeiten".<br/>

@@ -17,7 +17,7 @@ The examples described here are used to learn and understand the shift system of
 >>
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" align="Center" width="416"><img src="/nikodemak/JWManagement/wiki/images/VE-Teams_pic.png" align="Center" width="160"><br/>
 >
-> ### 3. Add meeting points
+> ### *additional* 3. Add meeting points
 >> `Übersicht/Verwaltung/Einstellungen/Treffpunkte` <br/> 
 >>- Add meeting point "Marketplace"
 >>- Load up a picture

@@ -1,20 +1,19 @@
-Die hier beschriebenen Beispiele, dienen zum erlernen und verstehen des Schichtsystems von jwmanagement.org<Br/><Br/>
+The examples described here are used to learn and understand the shift system of jwmanagement.org<Br/><Br/>
 >### Beschreibung eines Beispiels:
-> Für den Trolleydienst soll eine wöchentliche Schicht für die Innenstadt Schönhausen angelegt werden. Immer Montag und Dienstag von 10-12 Uhr.<br/> Die Einteilung soll für mindestens 2x Verkündiger und maximal 3x Verkündiger sofort zugesagt werden. Zusätzliche wird einen Start-Treffpunkt: "Rathaus" und Ende-Treffpunkte: "Marktplatz" benötigt. Für Start und Ende Treffpunkt, sollen Bilder eingefügt werden. Die Ortschaft "Schönhausen" sollte kenntlich gemacht werden. Die Schicht soll Informationen zur Vorgehensweise bekommen und einen Link der Route zu google maps. 
-## <a Name="1"/>3x Schritte zur Vorbereitung
-> ### 1. Einen Tag anlegen!
+> A weekly shift for the inner city of "Schönhausen" is to be created for the trolley service. Every Monday and Tuesday from 10 a.m. to 12 p.m..<br/> The shift should be confirmed immediately for a minimum of 2x publishers and a maximum of 3x publishers. There should be two meeting points: Start at "Town Hall" and end at "Market Square". The shift should have additional informations and a link to the route to google maps. 
+## <a Name="1"/>3 Steps to prepare
+> ### 1. Create a tag
 >> `Übersicht/Verwaltung/Einstellungen/Tag`<br/>
->>- Beschreibe einen eindeutigen Tag-Namen! Zum Beispiel "Trollydienst" <br/>
->>- Wähle ein passendes Bild! Zum Beispiel "Trolley"<br/>
+>>- Set up a tag-name. For example "Trolleyservice" <br/>
+>>- Choose a picture. For example "Trolley"<br/>
 >>
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Tags_1.png" alt="vTag" align="Top" width="512"><br/>
 >
-> ### 2. Einen Team anlegen!
+> ### 2. Create a team
 >> `Übersicht/Verwaltung/Einstellungen/Team`<br/>
->>- Verwende als Namen für dein Team, möglichst ein bis zwei kurze Wörter! Zum Beispiel "Innenstadt"
->>- Beschreibe im Textfeld des Teams die gewünschten Informationen zur Route. 
->>- Füge ein Bild mit der Route hinzu und einen Link der Route von google Maps<br/>
-*Eine Beschreibung zur Bedienung von google maps, ist nicht Bestandteil dieses Wiki*<br/>
+>>- Name your team, choose one or two short words! For example "Inner City" 
+>>- Maybe add some additional information or a link to google Maps*<br/>
+*How to use google maps is not a part of this wiki*<br/>
 >>
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" align="Center" width="416"><img src="/nikodemak/JWManagement/wiki/images/VE-Teams_pic.png" align="Center" width="160"><br/>
 >

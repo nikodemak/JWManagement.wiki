@@ -17,11 +17,11 @@ The examples described here are used to learn and understand the shift system of
 >>
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" align="Center" width="416"><img src="/nikodemak/JWManagement/wiki/images/VE-Teams_pic.png" align="Center" width="160"><br/>
 >
-> ### 3. Treffpunkte anlegen
+> ### 3. Add meeting points
 >> `Übersicht/Verwaltung/Einstellungen/Treffpunkte` <br/> 
->>- Füge einen Treffpunkt "Marktplatz" hinzu
->>- Lade ein Bild hoch.
->>- Füge einen weiteren Treffpunkt "Rathaus" und "Schönhausen" hinzu.<br/>
+>>- Add meeting point "Marketplace"
+>>- Load up a picture
+>>- Add another meeting point "Town Hall"<br/>
 >>
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Treff_1.png" align="Center" width="448"><img src="/nikodemak/JWManagement/wiki/images/VE-Treff_pic.png" align="Center" width="160"><br/>
 

@@ -3,14 +3,14 @@ The examples described here are used to learn and understand the shift system of
 > A weekly shift for the inner city of "Schönhausen" is to be created for the trolley service. Every Monday and Tuesday from 10 a.m. to 12 p.m..<br/> The shift should be confirmed immediately for a minimum of 2x publishers and a maximum of 3x publishers. There should be two meeting points: Start at "Town Hall" and end at "Market Square". The shift should have additional informations and a link to the route to google maps. 
 ## <a Name="1"/>3 Steps to prepare
 > ### 1. Create a tag
->> `Übersicht/Verwaltung/Einstellungen/Tag`<br/>
+>> `Overview/Settings/Tags`<br/>
 >>- Set up a tag-name. For example "Trolleyservice" <br/>
 >>- Choose a picture. For example "Trolley"<br/>
 >>
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Tags_1.png" alt="vTag" align="Top" width="512"><br/>
 >
 > ### 2. Create a team
->> `Übersicht/Verwaltung/Einstellungen/Team`<br/>
+>> `Overview/Settings/Teams`<br/>
 >>- Name your team, choose one or two short words! For example "Inner City" 
 >>- Maybe add some additional information or a link to google Maps*<br/>
 *How to use google maps is not a part of this wiki*<br/>
@@ -18,7 +18,7 @@ The examples described here are used to learn and understand the shift system of
 >><img src="/nikodemak/JWManagement/wiki/images/VE-Team_1.png" align="Center" width="416"><img src="/nikodemak/JWManagement/wiki/images/VE-Teams_pic.png" align="Center" width="160"><br/>
 >
 > ### *additional* 3. Add meeting points
->> `Übersicht/Verwaltung/Einstellungen/Treffpunkte` <br/> 
+>> `Overview/Settings/Meeting Point` <br/> 
 >>- Add meeting point "Marketplace"
 >>- Load up a picture
 >>- Add another meeting point "Town Hall"<br/>
@@ -28,25 +28,18 @@ The examples described here are used to learn and understand the shift system of
 ***
 ## <a Name="2"/>Add template week<br/>
 > ### 1. Add a template week 
->> `Übersicht/Verwaltung/Einstellungen/Tag`<br/>
+>> `Overview/Settings/Tags`<br/>
 Add a template week using the "+" symbol in the tag section and name it. For example "weekly".<br/>
 ><img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vnew.png" align="Center" width="256"><br/>
->### 2. Vorlagewoche bearbeiten<br/>
->>- Bearbeite die Vorlagewoche mit dem Werzeug-Symbol "🔧Schicht bearbeiten".<br/>
+>### 2. Edit template<br/>
+>>- Edit the template using the "🔧" symbol " and clicking "🔧Edit shifts"<br/>
 <img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vedit.png" align="Center" width="256"><br/>
->>- Um eine Schicht anzulegen tippe auf das blaue Plus-Symbol unterhalb des Montags. Es wird eine Schicht mit dem ersten Team angelegt.
->>- Wiederhole dies mit Dienstag<br/><img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_cop2.png" align="Center" width="256">
->  ### 2. Einen Start-Ende Treffpunkt und Ort einfügen
->> Tippe in die Montags-Schicht und ändere:
->>- den Start-Treffpunkt auf "Rathaus"
->>- den Ende-Treffpunkt auf "Marktplatz"
->>- den Ort wähle "Schönhausen". 
->>- Wiederhole dies beim Dienstag.<br/>
->> <img src="/nikodemak/JWManagement/wiki/images/VE-Vorlage_edit.png" align="Center" width="256"><br/>
+>>- To create a new shift use the blue "+" symbol which is placed underneath every day. A new shift is created. Click on the shift to edit all teh details, such as time, tags, schecuding option, teams, number of participants and metting points. 
+>>- With "Copy shift" you can create similar shifts like the one you created for every day in a week
 >>
-## <a Name="3"/>Schichten mit einer Vorlagewoche erstellen
-> ### Schichten anlegen
->> `Übersicht/Schichten/Trolleydienst`<br/>
+## <a Name="3"/>Creating weekly shifts using a template
+> ### Creating Shifts
+>> `Overview/Shifts`<br/>
 Im Drop-Down Menü der Wochenanzeige, findet man in der letzten Zeile die Funktion "+ Neue Woche anlegen". <br/>
 >> <img src="/nikodemak/JWManagement/wiki/images/S-Vorlage_add.png" align="Center" alt="S-Vorlage_add" width="512"><br/>
 >>

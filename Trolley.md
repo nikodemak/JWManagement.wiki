@@ -41,10 +41,7 @@ Add a template week using the "+" symbol in the tag section and name it. For exa
 > ### Creating Shifts
 >> `Overview/Shifts`<br/>
 Leave the settings section and go to the "Shifts"-section. Click on the actual week which is displayed in the centre. A drop-down opens, choose "Add a new week". <br/>
->> <img src="/nikodemak/JWManagement/wiki/images/S-Vorlage_add.png" align="Center" alt="S-Vorlage_add" width="512"><br/>
 >>
 >>A calendar opens, choose the week you want to add and the template week you want to apply for that week. For example **(Trolleydienst --> Wöchentlich)**. <br/>
->> <img src="/nikodemak/JWManagement/wiki/images/S-Kal_date.png" align="Center" alt="S-Kal_date" width="256"><br/>
 >>
 >>Each shift is going to be set up for that week exactly as you configured the template week.<br/>
->> <img src="/nikodemak/JWManagement/wiki/images/1.png" align="Center" width="128">

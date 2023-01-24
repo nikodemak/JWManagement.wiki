@@ -34,8 +34,8 @@ Add a template week using the "+" symbol in the tag section and name it. For exa
 >### 2. Edit template<br/>
 >>- Edit the template using the "🔧" symbol " and clicking "🔧Edit shifts"<br/>
 <img src="/nikodemak/JWManagement/wiki/images/VE-Tags_Vedit.png" align="Center" width="256"><br/>
->>- To create a new shift use the blue "+" symbol which is placed underneath every day. A new shift is created. Click on the shift to edit all teh details, such as time, tags, schecuding option, teams, number of participants and metting points. 
->>- With "Copy shift" you can create similar shifts like the one you created for every day in a week
+>>- To create a new shift use the blue "+" symbol which is placed underneath every day. A new shift is created. Click on the shift to edit all the details, such as time, tags, sceduling option, teams, number of participants and meeting points. 
+>>- With "Copy shift" you can create similar shifts like the one you created for every day in your template week
 >>
 ## <a Name="3"/>Creating weekly shifts using a template
 > ### Creating Shifts

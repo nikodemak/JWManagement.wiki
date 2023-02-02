@@ -11,10 +11,7 @@
 
 *Management Functions*
  - [Settings](/nikodemak/JWManagement/wiki/Settings)
- - [User](/nikodemak/JWManagement/wiki/User)
- - [Reports](/nikodemak/JWManagement/wiki/Reports)
- - [Store](/nikodemak/JWManagement/wiki/Store)
- - [Notes](/nikodemak/JWManagement/wiki/Notes)<br/>
+ - [User](/nikodemak/JWManagement/wiki/User)<br/>
 ***
 
 **Get help**
